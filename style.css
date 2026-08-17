@@ -143,24 +143,11 @@ body {
 ========================= */
 
 .about-hero {
-    min-height: 55vh;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    text-align: center;
-
-    padding: 80px 8%;
-
-    background:
-        linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
-        url("../hero.png");
-
-    background-size: cover;
-    background-position: center;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.65),
+                        rgba(0, 0, 0, 0.65)),
+        url("hero-mobile.png");
 }
-
 .about-hero-content {
     max-width: 800px;
 }
