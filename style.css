@@ -800,12 +800,12 @@ body {
         max-width: 90%;
     }
 
-    .hero {
-        min-height: 70vh;
-        background-image: url("../hero-mobile.png");
-        background-size: cover;
-        background-position: center;
-    }
+  .hero {
+    min-height: 70vh;
+    background-image: url("hero-mobile.png");
+    background-size: cover;
+    background-position: center;
+}
 
     .home-about {
         padding: 50px 6%;
